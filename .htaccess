@@ -1,0 +1,5 @@
+Options -Indexes
+
+
+
+ErrorDocument 404 "<h1>This Page Doesn't Exist</h1>"

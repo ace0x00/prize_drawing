@@ -3,7 +3,7 @@ const form = document.querySelector("#myForm");
 
 // creat a count down for prize drawing that close enrollment after end date
 
-var countDownDate = new Date("Aug 18, 2025 13:43:00").getTime();
+var countDownDate = new Date("Aug 19, 2025 13:43:00").getTime();
 
 var x = setInterval(function () {
     var counter = document.querySelector("#count-down");
